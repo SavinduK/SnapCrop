@@ -178,6 +178,14 @@
     <string name="editor_clear_all">Clear All</string>
     <string name="editor_add_text_hint">Enter text…</string>
     <string name="editor_apply_text">Add Text</string>
+    <string name="editor_eraser_area">Area</string>
+    <string name="editor_eraser_stroke">Stroke</string>
+    <string name="editor_eraser_size">Size</string>
+    <string name="editor_text_size">Size</string>
+    <string name="editor_add_text_btn">+ Text</string>
+    <string name="editor_move_text_cd">Move text</string>
+    <string name="editor_confirm_text_cd">Done editing text</string>
+    <string name="editor_delete_text_cd">Delete text</string>
     <string name="editor_popup_title">Screenshot Edited</string>
     <string name="editor_popup_share">Share</string>
     <string name="editor_popup_share_desc">Send screenshot directly</string>
